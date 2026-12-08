@@ -1,4 +1,4 @@
-"""Growth hook: the only entry fee is showing your work."""
+"""Growth hook entry: the only entry fee is showing your work."""
 
 import os
 from pathlib import Path
